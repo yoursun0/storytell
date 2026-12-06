@@ -8,15 +8,12 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test:rules": "tsx src/rules/check.ts",
-    "test:hit": "tsx src/view/hitArea.check.ts",
-    "test": "tsx src/rules/check.ts && tsx src/view/hitArea.check.ts"
+    "test:board": "tsx src/view/board.check.ts",
+    "test": "tsx src/rules/check.ts && tsx src/view/board.check.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vite": "^8.4.0"
-  },
-  "dependencies": {
-    "phaser": "^4.2.1"
   }
 }

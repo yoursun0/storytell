@@ -29,7 +29,7 @@ const bakerWedsKnight: LevelDef = {
   },
   hints: [
     'The page is read from left to right. Earlier panels change who people are later.',
-    'Vex begins promised to Bramble. Hover a place to read what it does.',
+    'Vex begins promised to Bramble. Select a place in the tray to read its rule.',
     'A grove makes two living people fall in love, and turns their old loves jealous.',
     'The throne will not marry Pip and Bramble while a living person still loves one of them.',
     'A new grove meeting can give that person someone else to love.',
