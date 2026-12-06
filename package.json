@@ -1,0 +1,22 @@
+{
+  "name": "storyteller",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test:rules": "tsx src/rules/check.ts",
+    "test:hit": "tsx src/view/hitArea.check.ts",
+    "test": "tsx src/rules/check.ts && tsx src/view/hitArea.check.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  }
+}
